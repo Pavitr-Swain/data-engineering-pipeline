@@ -1,0 +1,449 @@
+{
+  "sample_data": true,
+  "note": "Deterministic SAMPLE data (seed=42). No real users or revenue.",
+  "run": {
+    "raw_events": 502,
+    "valid": 479,
+    "rejected": 23,
+    "loaded": 479
+  },
+  "analytics": {
+    "revenue_by_category": [
+      {
+        "category": "Electronics",
+        "orders": 233,
+        "revenue_inr": 1697711.0
+      },
+      {
+        "category": "Accessories",
+        "orders": 63,
+        "revenue_inr": 338646.0
+      },
+      {
+        "category": "Home",
+        "orders": 107,
+        "revenue_inr": 228441.0
+      },
+      {
+        "category": "Stationery",
+        "orders": 76,
+        "revenue_inr": 58604.0
+      }
+    ],
+    "revenue_by_city": [
+      {
+        "city": "Chennai",
+        "orders": 83,
+        "revenue_inr": 419380.0
+      },
+      {
+        "city": "Pune",
+        "orders": 88,
+        "revenue_inr": 418974.0
+      },
+      {
+        "city": "Mumbai",
+        "orders": 90,
+        "revenue_inr": 402678.0
+      },
+      {
+        "city": "Hyderabad",
+        "orders": 74,
+        "revenue_inr": 395715.0
+      },
+      {
+        "city": "Delhi",
+        "orders": 75,
+        "revenue_inr": 343717.0
+      },
+      {
+        "city": "Bengaluru",
+        "orders": 69,
+        "revenue_inr": 342938.0
+      }
+    ],
+    "revenue_by_channel": [
+      {
+        "channel": "ios",
+        "orders": 129,
+        "revenue_inr": 707578.0
+      },
+      {
+        "channel": "android",
+        "orders": 127,
+        "revenue_inr": 561394.0
+      },
+      {
+        "channel": "partner_api",
+        "orders": 117,
+        "revenue_inr": 552404.0
+      },
+      {
+        "channel": "web",
+        "orders": 106,
+        "revenue_inr": 502026.0
+      }
+    ],
+    "top_products": [
+      {
+        "product_name": "Headphones",
+        "units": 136,
+        "revenue_inr": 679864.0
+      },
+      {
+        "product_name": "Mechanical Keyboard",
+        "units": 181,
+        "revenue_inr": 633319.0
+      },
+      {
+        "product_name": "Backpack",
+        "units": 154,
+        "revenue_inr": 338646.0
+      },
+      {
+        "product_name": "USB-C Hub",
+        "units": 152,
+        "revenue_inr": 288648.0
+      },
+      {
+        "product_name": "Desk Lamp",
+        "units": 124,
+        "revenue_inr": 161076.0
+      }
+    ],
+    "daily_revenue": [
+      {
+        "order_date": "2026-01-01",
+        "orders": 5,
+        "revenue_inr": 16086.0
+      },
+      {
+        "order_date": "2026-01-02",
+        "orders": 4,
+        "revenue_inr": 9192.0
+      },
+      {
+        "order_date": "2026-01-03",
+        "orders": 7,
+        "revenue_inr": 38682.0
+      },
+      {
+        "order_date": "2026-01-04",
+        "orders": 6,
+        "revenue_inr": 35986.0
+      },
+      {
+        "order_date": "2026-01-05",
+        "orders": 10,
+        "revenue_inr": 56276.0
+      },
+      {
+        "order_date": "2026-01-06",
+        "orders": 13,
+        "revenue_inr": 61264.0
+      },
+      {
+        "order_date": "2026-01-07",
+        "orders": 9,
+        "revenue_inr": 31881.0
+      },
+      {
+        "order_date": "2026-01-08",
+        "orders": 7,
+        "revenue_inr": 24280.0
+      },
+      {
+        "order_date": "2026-01-09",
+        "orders": 10,
+        "revenue_inr": 57269.0
+      },
+      {
+        "order_date": "2026-01-10",
+        "orders": 11,
+        "revenue_inr": 32476.0
+      },
+      {
+        "order_date": "2026-01-11",
+        "orders": 3,
+        "revenue_inr": 9092.0
+      },
+      {
+        "order_date": "2026-01-12",
+        "orders": 12,
+        "revenue_inr": 68369.0
+      },
+      {
+        "order_date": "2026-01-13",
+        "orders": 5,
+        "revenue_inr": 26788.0
+      },
+      {
+        "order_date": "2026-01-14",
+        "orders": 6,
+        "revenue_inr": 48682.0
+      },
+      {
+        "order_date": "2026-01-15",
+        "orders": 6,
+        "revenue_inr": 33486.0
+      },
+      {
+        "order_date": "2026-01-16",
+        "orders": 7,
+        "revenue_inr": 42479.0
+      },
+      {
+        "order_date": "2026-01-17",
+        "orders": 2,
+        "revenue_inr": 16996.0
+      },
+      {
+        "order_date": "2026-01-18",
+        "orders": 6,
+        "revenue_inr": 27785.0
+      },
+      {
+        "order_date": "2026-01-19",
+        "orders": 8,
+        "revenue_inr": 49383.0
+      },
+      {
+        "order_date": "2026-01-20",
+        "orders": 6,
+        "revenue_inr": 13089.0
+      },
+      {
+        "order_date": "2026-01-21",
+        "orders": 7,
+        "revenue_inr": 15687.0
+      },
+      {
+        "order_date": "2026-01-22",
+        "orders": 4,
+        "revenue_inr": 15690.0
+      },
+      {
+        "order_date": "2026-01-23",
+        "orders": 8,
+        "revenue_inr": 33980.0
+      },
+      {
+        "order_date": "2026-01-24",
+        "orders": 7,
+        "revenue_inr": 16181.0
+      },
+      {
+        "order_date": "2026-01-25",
+        "orders": 6,
+        "revenue_inr": 54581.0
+      },
+      {
+        "order_date": "2026-01-26",
+        "orders": 10,
+        "revenue_inr": 43575.0
+      },
+      {
+        "order_date": "2026-01-27",
+        "orders": 17,
+        "revenue_inr": 94863.0
+      },
+      {
+        "order_date": "2026-01-28",
+        "orders": 7,
+        "revenue_inr": 73478.0
+      },
+      {
+        "order_date": "2026-01-29",
+        "orders": 4,
+        "revenue_inr": 6592.0
+      },
+      {
+        "order_date": "2026-01-30",
+        "orders": 7,
+        "revenue_inr": 37184.0
+      },
+      {
+        "order_date": "2026-01-31",
+        "orders": 4,
+        "revenue_inr": 9887.0
+      },
+      {
+        "order_date": "2026-02-01",
+        "orders": 6,
+        "revenue_inr": 25787.0
+      },
+      {
+        "order_date": "2026-02-02",
+        "orders": 13,
+        "revenue_inr": 43162.0
+      },
+      {
+        "order_date": "2026-02-03",
+        "orders": 10,
+        "revenue_inr": 36179.0
+      },
+      {
+        "order_date": "2026-02-04",
+        "orders": 8,
+        "revenue_inr": 27381.0
+      },
+      {
+        "order_date": "2026-02-05",
+        "orders": 9,
+        "revenue_inr": 64276.0
+      },
+      {
+        "order_date": "2026-02-06",
+        "orders": 10,
+        "revenue_inr": 47771.0
+      },
+      {
+        "order_date": "2026-02-07",
+        "orders": 9,
+        "revenue_inr": 64277.0
+      },
+      {
+        "order_date": "2026-02-08",
+        "orders": 14,
+        "revenue_inr": 62670.0
+      },
+      {
+        "order_date": "2026-02-09",
+        "orders": 12,
+        "revenue_inr": 62967.0
+      },
+      {
+        "order_date": "2026-02-10",
+        "orders": 8,
+        "revenue_inr": 31985.0
+      },
+      {
+        "order_date": "2026-02-11",
+        "orders": 1,
+        "revenue_inr": 299.0
+      },
+      {
+        "order_date": "2026-02-12",
+        "orders": 9,
+        "revenue_inr": 46478.0
+      },
+      {
+        "order_date": "2026-02-13",
+        "orders": 4,
+        "revenue_inr": 16788.0
+      },
+      {
+        "order_date": "2026-02-14",
+        "orders": 4,
+        "revenue_inr": 23092.0
+      },
+      {
+        "order_date": "2026-02-15",
+        "orders": 11,
+        "revenue_inr": 65570.0
+      },
+      {
+        "order_date": "2026-02-16",
+        "orders": 8,
+        "revenue_inr": 35080.0
+      },
+      {
+        "order_date": "2026-02-17",
+        "orders": 7,
+        "revenue_inr": 25380.0
+      },
+      {
+        "order_date": "2026-02-18",
+        "orders": 9,
+        "revenue_inr": 26779.0
+      },
+      {
+        "order_date": "2026-02-19",
+        "orders": 13,
+        "revenue_inr": 44266.0
+      },
+      {
+        "order_date": "2026-02-20",
+        "orders": 11,
+        "revenue_inr": 70469.0
+      },
+      {
+        "order_date": "2026-02-21",
+        "orders": 9,
+        "revenue_inr": 58673.0
+      },
+      {
+        "order_date": "2026-02-22",
+        "orders": 10,
+        "revenue_inr": 63776.0
+      },
+      {
+        "order_date": "2026-02-23",
+        "orders": 9,
+        "revenue_inr": 37175.0
+      },
+      {
+        "order_date": "2026-02-24",
+        "orders": 8,
+        "revenue_inr": 21088.0
+      },
+      {
+        "order_date": "2026-02-25",
+        "orders": 9,
+        "revenue_inr": 47582.0
+      },
+      {
+        "order_date": "2026-02-26",
+        "orders": 6,
+        "revenue_inr": 24687.0
+      },
+      {
+        "order_date": "2026-02-27",
+        "orders": 11,
+        "revenue_inr": 47674.0
+      },
+      {
+        "order_date": "2026-02-28",
+        "orders": 4,
+        "revenue_inr": 26487.0
+      },
+      {
+        "order_date": "2026-03-01",
+        "orders": 12,
+        "revenue_inr": 72868.0
+      },
+      {
+        "order_date": "2026-03-02",
+        "orders": 1,
+        "revenue_inr": 1497.0
+      }
+    ],
+    "repeat_customers": [
+      {
+        "repeat_customers": 114
+      }
+    ],
+    "rejection_reasons": [
+      {
+        "reasons": "invalid:quantity<=0",
+        "n": 7
+      },
+      {
+        "reasons": "invalid:event_ts",
+        "n": 6
+      },
+      {
+        "reasons": "missing:unit_price_inr",
+        "n": 5
+      },
+      {
+        "reasons": "missing:customer_id",
+        "n": 3
+      },
+      {
+        "reasons": "duplicate:event_id",
+        "n": 2
+      }
+    ]
+  }
+}
